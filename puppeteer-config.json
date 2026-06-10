@@ -1,0 +1,13 @@
+{
+  "executablePath": "/usr/bin/chromium",
+  "headless": true,
+  "args": [
+    "--no-sandbox",
+    "--disable-setuid-sandbox",
+    "--disable-dev-shm-usage",
+    "--disable-crash-reporter",
+    "--disable-breakpad",
+    "--disable-gpu",
+    "--single-process"
+  ]
+}

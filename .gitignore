@@ -1,0 +1,11 @@
+# Generated build artifacts
+combined_draft.md
+render/combined_manual.md
+render/*.docx
+render/photo/*
+!render/photo/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+
